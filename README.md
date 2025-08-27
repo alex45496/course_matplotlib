@@ -1,4 +1,5 @@
-### Тестовый проект на python по курсу "Библиотека Matplotlib. Визуализация данных в Python".  
+### Тестовый проект на python по курсу:  
+### "Библиотека Matplotlib. Визуализация данных в Python"  
 
 Ссылка на курс - https://stepik.org/course/197483/info  
 
@@ -7,7 +8,7 @@
 1. Клонирование репозитория
 
 ```shell
-git clone ...
+git clone git@github.com:alex45496/course_matplotlib.git
 ```
 
 2. Переход в директорию
@@ -19,7 +20,7 @@ cd course_matplotlib
 3. Создание виртуального окружения
 
 ```shell
-python3 -m venv venv
+python3.10 -m venv venv
 ```
 
 4. Активация виртуального окружения
